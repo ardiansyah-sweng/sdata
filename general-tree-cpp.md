@@ -30,12 +30,12 @@ int main() {
 #include <vector>
 using namespace std;
 
-struct Node {
-    string name;
-    bool isFile;
-    Node* parent;
-    vector<Node*> children;
-};
+struct Node { // <-- baris baru
+    string name; // <-- baris baru
+    bool isFile; // <-- baris baru
+    Node* parent; // <-- baris baru
+    vector<Node*> children; // <-- baris baru
+}; // <-- baris baru
 
 int main() {
     return 0;
@@ -55,14 +55,14 @@ struct Node {
     vector<Node*> children;
 };
 
-Node* createNode(string name, bool isFile, Node* parent){
-    Node* node = new Node();
-    node->name = name;
-    node->isFile = isFile;
-    node->parent = parent;
-    
-    return node;
-}
+Node* createNode(string name, bool isFile, Node* parent){ // <-- baris baru
+    Node* node = new Node(); // <-- baris baru
+    node->name = name; // <-- baris baru
+    node->isFile = isFile; // <-- baris baru
+    node->parent = parent; // <-- baris baru
+     
+    return node; // <-- baris baru
+} // <-- baris baru
 
 int main() {
     return 0;
@@ -531,7 +531,183 @@ Pastikan `findChild()` dipindah setelah `createNode()` agar bisa dikenali dan di
 ## Langkah 10. Mengubah nama folder/file
 
 ---
-## Langkah 11. Menghapus folder/file
+## Langkah 11. Menghapus file dengan `rm()`
+```cpp
+#include <iostream>
+#include <vector>
+using namespace std;
+
+struct Node {
+    string name;
+    bool isFile;
+    Node* parent;
+    vector<Node*> children;
+};
+
+Node* createNode(string name, bool isFile, Node* parent){
+    Node* node = new Node();
+    node->name = name;
+    node->isFile = isFile;
+    node->parent = parent;
+    
+    return node;
+}
+
+Node* findChild(Node* parent, string name){
+    for (Node* child: parent->children){
+        if (child->name == name)
+            return child;
+    }
+    return nullptr;
+}
+
+//membuat direktori
+void mkdir(Node* parent, string name){
+    
+    // CEK DUPLIKAT
+    if (findChild(parent, name) != nullptr){
+        cout << "ERROR: Nama folder/file sudah ada: "
+             << name << endl;
+
+        return;
+    }
+    
+    Node* folder = createNode(name, false, parent);
+    parent->children.push_back(folder);
+    
+    cout << "Folder berhasil dibuat: "
+         << name << endl;    
+}
+
+//membuat file
+void touch(Node* parent, string name){
+    
+    // CEK DUPLIKAT
+    if (findChild(parent, name) != nullptr){
+        cout << "ERROR: Nama folder/file sudah ada: "
+             << name << endl;
+        return;
+    }
+    
+    Node* file = createNode(name, true, parent);
+    parent->children.push_back(file);
+    
+    cout <<"File berhasil dibuat: "<<name<<endl;
+}
+
+void printTree(Node* node, string indent=""){
+    cout << indent;
+    if (node->isFile)
+        cout << "📄 ";
+    else
+        cout << "📁 ";
+    
+    cout << node->name <<" "<<node->children.size() << " " << node << endl;
+
+    for (Node* child: node->children){
+        printTree(child, indent + "  ");
+    }
+}
+
+void rm(Node* parent, string name){
+    Node* child = findChild(parent, name);
+    
+    if (child != nullptr){
+        for(auto it = parent->children.begin();
+            it != parent->children.end();
+            it++){
+                if (*it == child){
+                    delete child;
+                    parent->children.erase(it);
+                    break;
+                }
+            }
+        cout << name << " dihapus.";
+    }
+    else
+        cout << name << " tidak ada." << endl;
+}
+
+int main() {
+    Node* root = createNode("/root", false, nullptr);
+
+    mkdir(root, "Documents");
+    touch(root, "system.exe");
+    
+    //masuk ke folder Documents
+    Node* documents = findChild(root, "Documents");
+    //buat folder Kuliah SData
+    mkdir(documents, "Kuliah SData");
+    //buat folder Bank Soal SData
+    mkdir(documents, "Bank Soal SData");
+    
+    //masuk ke folder Kuliah SData
+    Node* kuliahSData = findChild(documents, "Kuliah SData");
+    touch(kuliahSData, "general-tree.cpp");
+    touch(kuliahSData, "general-tree.exe");
+    mkdir(kuliahSData, "Images");
+    
+    cout << endl;
+    
+    printTree(root);
+
+    cout << endl;
+
+    rm(kuliahSData, "general-tree.cpp");
+    
+    cout << endl;
+
+    printTree(root);
+
+    
+    return 0;
+}
+```
+### Output
+```
+Folder berhasil dibuat: Documents
+File berhasil dibuat: system.exe
+Folder berhasil dibuat: Kuliah SData
+Folder berhasil dibuat: Bank Soal SData
+File berhasil dibuat: general-tree.cpp
+File berhasil dibuat: general-tree.exe
+Folder berhasil dibuat: Images
+
+📁 /root 2 0x3a1f32b0
+  📁 Documents 2 0x3a1f3300
+    📁 Kuliah SData 3 0x3a1f37f0
+      📄 general-tree.cpp 0 0x3a1f38d0
+      📄 general-tree.exe 0 0x3a1f3970
+      📁 Images 0 0x3a1f39f0
+    📁 Bank Soal SData 0 0x3a1f3840
+  📄 system.exe 0 0x3a1f3780
+
+general-tree.cpp dihapus.
+setelah dihapus
+📁 /root 2 0x3a1f32b0
+  📁 Documents 2 0x3a1f3300
+    📁 Kuliah SData 2 0x3a1f37f0
+      📄 general-tree.exe 0 0x3a1f3970
+      📁 Images 0 0x3a1f39f0
+    📁 Bank Soal SData 0 0x3a1f3840
+  📄 system.exe 0 0x3a1f3780
+
+
+=== Code Execution Successful ===
+```
+
+#### Menghapus `general-tree.ext`
+
+
+Cara menghapus yang sudah dipraktikkan ini cukup merepotkan karena kita harus masuk secara manual ke folder tempat file berada. Adakah cara yang lebih sederhana? Tentu! Kita akan pakai fungsi `findRecursive()`.
+
+---
+## Langkah 12. Menjelajahi file/folder secara otomatis dengan `findRecursive`
+```cpp
+
+```
+
+
 ---
 ## Diskusi & Latihan
 1. Misalnya kita sudah sampai ke dalam folder `Images`. Bagaimana caranya agar posisi kita balik ke folder satu tingkat ke atasnya yaitu `Kuliah` atau langsung ke `root`?

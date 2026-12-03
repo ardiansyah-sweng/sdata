@@ -1,0 +1,4412 @@
+[
+  {
+    "code": 5633,
+    "title": "Pemrograman Web Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1673,
+    "title": "Basis Data Vol.3",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7737,
+    "title": "Cloud Computing Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 1633,
+    "title": "Sistem Operasi Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 9301,
+    "title": "Machine Learning Vol.10",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 7985,
+    "title": "Internet of Things Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 6340,
+    "title": "Struktur Data Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 8396,
+    "title": "Computer Vision Vol.5",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 3059,
+    "title": "Algoritma Vol.4",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 7729,
+    "title": "Pemrograman Mobile Vol.1",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9826,
+    "title": "Machine Learning Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 6944,
+    "title": "Internet of Things Vol.10",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3252,
+    "title": "Algoritma Vol.9",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 2737,
+    "title": "Struktur Data Vol.8",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3666,
+    "title": "Internet of Things Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1630,
+    "title": "Jaringan Komputer Vol.4",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 1616,
+    "title": "Internet of Things Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 6564,
+    "title": "Data Mining Vol.10",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 8230,
+    "title": "Cloud Computing Vol.3",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3885,
+    "title": "Pemrograman Web Vol.4",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 7217,
+    "title": "Cloud Computing Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 7505,
+    "title": "Pemrograman Web Vol.3",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 2576,
+    "title": "Jaringan Komputer Vol.2",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2160,
+    "title": "Sistem Operasi Vol.1",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 1167,
+    "title": "Computer Vision Vol.5",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1538,
+    "title": "Basis Data Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9543,
+    "title": "Sistem Operasi Vol.10",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 6639,
+    "title": "Internet of Things Vol.4",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4868,
+    "title": "Rekayasa Perangkat Lunak Vol.1",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 2879,
+    "title": "Komputasi Paralel Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 7318,
+    "title": "Computer Vision Vol.7",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3716,
+    "title": "Basis Data Vol.7",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5193,
+    "title": "Data Mining Vol.5",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 7011,
+    "title": "Pemrograman Web Vol.7",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 7365,
+    "title": "Data Mining Vol.1",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 9015,
+    "title": "Pemrograman Mobile Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2190,
+    "title": "Internet of Things Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 8149,
+    "title": "Sistem Operasi Vol.8",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 9148,
+    "title": "Struktur Data Vol.2",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 8489,
+    "title": "Pemrograman C++ Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1644,
+    "title": "Basis Data Vol.6",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7968,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8606,
+    "title": "Algoritma Vol.6",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 4283,
+    "title": "Pemrograman Mobile Vol.3",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 6942,
+    "title": "Android Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3531,
+    "title": "Komputasi Paralel Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 9403,
+    "title": "Keamanan Siber Vol.8",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 4063,
+    "title": "Internet of Things Vol.1",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2626,
+    "title": "Pemrograman Java Vol.5",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1087,
+    "title": "Keamanan Siber Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9028,
+    "title": "Pemrograman C++ Vol.5",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 9645,
+    "title": "Cloud Computing Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3500,
+    "title": "Kecerdasan Buatan Vol.9",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7935,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2194,
+    "title": "Pemrograman Java Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1255,
+    "title": "Cloud Computing Vol.5",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 1483,
+    "title": "Algoritma Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3747,
+    "title": "Cloud Computing Vol.7",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3630,
+    "title": "Keamanan Siber Vol.3",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3229,
+    "title": "Komputasi Paralel Vol.4",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5712,
+    "title": "Sistem Operasi Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4435,
+    "title": "Pemrograman Java Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 9714,
+    "title": "Basis Data Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5272,
+    "title": "Algoritma Vol.6",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 4870,
+    "title": "Android Vol.6",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6481,
+    "title": "Pemrograman Python Vol.5",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3261,
+    "title": "Machine Learning Vol.6",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 5089,
+    "title": "Internet of Things Vol.2",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4043,
+    "title": "Pemrograman Java Vol.7",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3262,
+    "title": "Computer Vision Vol.10",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 7697,
+    "title": "Android Vol.3",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3482,
+    "title": "Cloud Computing Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 2523,
+    "title": "Basis Data Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8987,
+    "title": "Internet of Things Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 5080,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 8443,
+    "title": "Keamanan Siber Vol.5",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8733,
+    "title": "Basis Data Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 1881,
+    "title": "Rekayasa Perangkat Lunak Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 3193,
+    "title": "Machine Learning Vol.1",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6486,
+    "title": "Pemrograman Java Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 6490,
+    "title": "Cloud Computing Vol.10",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7192,
+    "title": "Data Mining Vol.7",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2255,
+    "title": "Sistem Operasi Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 5971,
+    "title": "Struktur Data Vol.5",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 4100,
+    "title": "Pemrograman Mobile Vol.10",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1147,
+    "title": "Pemrograman Mobile Vol.8",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 7562,
+    "title": "Pemrograman Mobile Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1275,
+    "title": "Rekayasa Perangkat Lunak Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1060,
+    "title": "Pemrograman Python Vol.2",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 9417,
+    "title": "Jaringan Komputer Vol.4",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 3802,
+    "title": "Internet of Things Vol.7",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 5279,
+    "title": "Pemrograman Java Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 3242,
+    "title": "Rekayasa Perangkat Lunak Vol.9",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4612,
+    "title": "Pemrograman Java Vol.9",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3706,
+    "title": "Android Vol.7",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 4537,
+    "title": "Cloud Computing Vol.7",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1136,
+    "title": "Machine Learning Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 8677,
+    "title": "Jaringan Komputer Vol.1",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 2514,
+    "title": "Keamanan Siber Vol.2",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8369,
+    "title": "Cloud Computing Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 2334,
+    "title": "Keamanan Siber Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 6988,
+    "title": "Data Mining Vol.10",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3307,
+    "title": "Basis Data Vol.5",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2889,
+    "title": "Pemrograman Mobile Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 2166,
+    "title": "Android Vol.2",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3916,
+    "title": "Pemrograman C++ Vol.6",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7030,
+    "title": "Android Vol.10",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 1936,
+    "title": "Keamanan Siber Vol.10",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 2560,
+    "title": "Pemrograman Python Vol.5",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5684,
+    "title": "Basis Data Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6892,
+    "title": "Pemrograman Java Vol.8",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6873,
+    "title": "Sistem Operasi Vol.3",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 7143,
+    "title": "Basis Data Vol.7",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3238,
+    "title": "Rekayasa Perangkat Lunak Vol.3",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 7231,
+    "title": "Pemrograman C++ Vol.3",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 4909,
+    "title": "Komputasi Paralel Vol.9",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 5489,
+    "title": "Pemrograman Python Vol.7",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 4035,
+    "title": "Sistem Operasi Vol.1",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1302,
+    "title": "Keamanan Siber Vol.1",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 5964,
+    "title": "Rekayasa Perangkat Lunak Vol.5",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 8601,
+    "title": "Pemrograman C++ Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8444,
+    "title": "Pemrograman Python Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 5611,
+    "title": "Pemrograman Python Vol.9",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 4303,
+    "title": "Pemrograman Java Vol.4",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 2928,
+    "title": "Computer Vision Vol.10",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2306,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 8616,
+    "title": "Rekayasa Perangkat Lunak Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 4559,
+    "title": "Struktur Data Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5927,
+    "title": "Computer Vision Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 6029,
+    "title": "Data Mining Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6444,
+    "title": "Internet of Things Vol.3",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1366,
+    "title": "Pemrograman Web Vol.7",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8998,
+    "title": "Pemrograman Web Vol.1",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6687,
+    "title": "Pemrograman Mobile Vol.5",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6298,
+    "title": "Cloud Computing Vol.2",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3988,
+    "title": "Struktur Data Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 6742,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3882,
+    "title": "Jaringan Komputer Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3546,
+    "title": "Kecerdasan Buatan Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9042,
+    "title": "Struktur Data Vol.2",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2897,
+    "title": "Pemrograman Python Vol.10",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 8068,
+    "title": "Computer Vision Vol.1",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3821,
+    "title": "Rekayasa Perangkat Lunak Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2506,
+    "title": "Jaringan Komputer Vol.1",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4288,
+    "title": "Jaringan Komputer Vol.2",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 6121,
+    "title": "Machine Learning Vol.1",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 9812,
+    "title": "Pemrograman C++ Vol.5",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4436,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 1603,
+    "title": "Android Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 9729,
+    "title": "Pemrograman Python Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 9199,
+    "title": "Internet of Things Vol.1",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6833,
+    "title": "Komputasi Paralel Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2580,
+    "title": "Basis Data Vol.2",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8724,
+    "title": "Pemrograman Mobile Vol.2",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3914,
+    "title": "Struktur Data Vol.3",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1121,
+    "title": "Jaringan Komputer Vol.10",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1575,
+    "title": "Pemrograman Web Vol.2",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2612,
+    "title": "Pemrograman Mobile Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3909,
+    "title": "Pemrograman Python Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2421,
+    "title": "Pemrograman Mobile Vol.7",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 5062,
+    "title": "Pemrograman Mobile Vol.2",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1613,
+    "title": "Data Mining Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6242,
+    "title": "Algoritma Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5680,
+    "title": "Computer Vision Vol.1",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 4085,
+    "title": "Basis Data Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4084,
+    "title": "Computer Vision Vol.5",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 7161,
+    "title": "Internet of Things Vol.6",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 6501,
+    "title": "Basis Data Vol.1",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3539,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 8393,
+    "title": "Pemrograman Python Vol.2",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3979,
+    "title": "Jaringan Komputer Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 4516,
+    "title": "Basis Data Vol.4",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 4071,
+    "title": "Pemrograman C++ Vol.10",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2614,
+    "title": "Pemrograman C++ Vol.10",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 1008,
+    "title": "Internet of Things Vol.2",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9112,
+    "title": "Pemrograman Mobile Vol.3",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 8915,
+    "title": "Struktur Data Vol.6",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2083,
+    "title": "Android Vol.4",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4658,
+    "title": "Sistem Operasi Vol.10",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7520,
+    "title": "Kecerdasan Buatan Vol.6",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 6753,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2033,
+    "title": "Pemrograman C++ Vol.4",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5602,
+    "title": "Internet of Things Vol.5",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5615,
+    "title": "Data Mining Vol.2",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6737,
+    "title": "Komputasi Paralel Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 2922,
+    "title": "Android Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 1568,
+    "title": "Struktur Data Vol.2",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4309,
+    "title": "Pemrograman Web Vol.4",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 5892,
+    "title": "Data Mining Vol.2",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5526,
+    "title": "Kecerdasan Buatan Vol.5",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2134,
+    "title": "Pemrograman C++ Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3650,
+    "title": "Sistem Operasi Vol.4",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 2212,
+    "title": "Android Vol.9",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 6039,
+    "title": "Internet of Things Vol.7",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6965,
+    "title": "Pemrograman Python Vol.4",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4384,
+    "title": "Algoritma Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1984,
+    "title": "Komputasi Paralel Vol.1",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 3397,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 8766,
+    "title": "Pemrograman C++ Vol.7",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3049,
+    "title": "Pemrograman Python Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9123,
+    "title": "Internet of Things Vol.3",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 5914,
+    "title": "Pemrograman Web Vol.10",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8913,
+    "title": "Jaringan Komputer Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1836,
+    "title": "Kecerdasan Buatan Vol.10",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4797,
+    "title": "Algoritma Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3302,
+    "title": "Algoritma Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 2856,
+    "title": "Pemrograman Python Vol.1",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 9459,
+    "title": "Cloud Computing Vol.9",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 9455,
+    "title": "Cloud Computing Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 2147,
+    "title": "Sistem Operasi Vol.5",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2908,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4176,
+    "title": "Basis Data Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 4530,
+    "title": "Basis Data Vol.7",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2553,
+    "title": "Komputasi Paralel Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 9573,
+    "title": "Sistem Operasi Vol.2",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 9186,
+    "title": "Struktur Data Vol.10",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9928,
+    "title": "Pemrograman Web Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8457,
+    "title": "Android Vol.1",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 2717,
+    "title": "Pemrograman Java Vol.2",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6731,
+    "title": "Android Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6425,
+    "title": "Struktur Data Vol.5",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1045,
+    "title": "Pemrograman Mobile Vol.6",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1053,
+    "title": "Pemrograman Java Vol.5",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 5884,
+    "title": "Kecerdasan Buatan Vol.6",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 2766,
+    "title": "Algoritma Vol.6",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 4454,
+    "title": "Jaringan Komputer Vol.5",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 5077,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9950,
+    "title": "Pemrograman Mobile Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1224,
+    "title": "Basis Data Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 9564,
+    "title": "Komputasi Paralel Vol.7",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 4399,
+    "title": "Algoritma Vol.10",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 5794,
+    "title": "Android Vol.10",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1696,
+    "title": "Android Vol.7",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 5096,
+    "title": "Basis Data Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3764,
+    "title": "Computer Vision Vol.2",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 3937,
+    "title": "Kecerdasan Buatan Vol.4",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 5104,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 5476,
+    "title": "Machine Learning Vol.7",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 5221,
+    "title": "Pemrograman Python Vol.2",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7348,
+    "title": "Pemrograman Mobile Vol.5",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3416,
+    "title": "Pemrograman Web Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4464,
+    "title": "Pemrograman C++ Vol.5",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7744,
+    "title": "Algoritma Vol.10",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3568,
+    "title": "Struktur Data Vol.7",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 1223,
+    "title": "Kecerdasan Buatan Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 2946,
+    "title": "Jaringan Komputer Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 9649,
+    "title": "Kecerdasan Buatan Vol.10",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 7362,
+    "title": "Algoritma Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3745,
+    "title": "Pemrograman Mobile Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 2673,
+    "title": "Pemrograman C++ Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1981,
+    "title": "Kecerdasan Buatan Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4476,
+    "title": "Rekayasa Perangkat Lunak Vol.7",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 2859,
+    "title": "Internet of Things Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1835,
+    "title": "Pemrograman Python Vol.5",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7790,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 6368,
+    "title": "Pemrograman Python Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 3684,
+    "title": "Algoritma Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3156,
+    "title": "Algoritma Vol.7",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 5753,
+    "title": "Kecerdasan Buatan Vol.4",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3069,
+    "title": "Computer Vision Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 1807,
+    "title": "Sistem Operasi Vol.7",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 8478,
+    "title": "Pemrograman Mobile Vol.6",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3880,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 6291,
+    "title": "Kecerdasan Buatan Vol.4",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 5699,
+    "title": "Pemrograman C++ Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 6180,
+    "title": "Data Mining Vol.1",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 9659,
+    "title": "Basis Data Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8792,
+    "title": "Algoritma Vol.8",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6359,
+    "title": "Basis Data Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4519,
+    "title": "Computer Vision Vol.3",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 7385,
+    "title": "Pemrograman Web Vol.1",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 3597,
+    "title": "Keamanan Siber Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 7186,
+    "title": "Android Vol.2",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1310,
+    "title": "Keamanan Siber Vol.2",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 9973,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9804,
+    "title": "Android Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 6248,
+    "title": "Pemrograman Mobile Vol.10",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 7026,
+    "title": "Keamanan Siber Vol.7",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3974,
+    "title": "Android Vol.1",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 8357,
+    "title": "Basis Data Vol.6",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7528,
+    "title": "Internet of Things Vol.5",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5037,
+    "title": "Pemrograman Java Vol.7",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3751,
+    "title": "Machine Learning Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4769,
+    "title": "Cloud Computing Vol.9",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3099,
+    "title": "Basis Data Vol.7",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 8560,
+    "title": "Komputasi Paralel Vol.4",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 5495,
+    "title": "Komputasi Paralel Vol.5",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 8753,
+    "title": "Pemrograman C++ Vol.10",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 4218,
+    "title": "Pemrograman Mobile Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 6828,
+    "title": "Struktur Data Vol.3",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 2864,
+    "title": "Keamanan Siber Vol.1",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8087,
+    "title": "Cloud Computing Vol.8",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 6888,
+    "title": "Algoritma Vol.9",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8418,
+    "title": "Sistem Operasi Vol.1",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 2085,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 8132,
+    "title": "Pemrograman Python Vol.6",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3234,
+    "title": "Struktur Data Vol.4",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3692,
+    "title": "Cloud Computing Vol.2",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1854,
+    "title": "Android Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2852,
+    "title": "Internet of Things Vol.4",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 3709,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8433,
+    "title": "Kecerdasan Buatan Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6556,
+    "title": "Rekayasa Perangkat Lunak Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 7595,
+    "title": "Struktur Data Vol.8",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2359,
+    "title": "Pemrograman Python Vol.10",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 9560,
+    "title": "Pemrograman Python Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 9443,
+    "title": "Data Mining Vol.2",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3887,
+    "title": "Komputasi Paralel Vol.7",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 1900,
+    "title": "Pemrograman Java Vol.5",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 6389,
+    "title": "Android Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 9704,
+    "title": "Pemrograman Java Vol.10",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 8996,
+    "title": "Rekayasa Perangkat Lunak Vol.1",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8074,
+    "title": "Computer Vision Vol.4",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7999,
+    "title": "Pemrograman Java Vol.4",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 8481,
+    "title": "Komputasi Paralel Vol.3",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 4575,
+    "title": "Machine Learning Vol.6",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1198,
+    "title": "Algoritma Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4081,
+    "title": "Jaringan Komputer Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 8809,
+    "title": "Komputasi Paralel Vol.5",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 7910,
+    "title": "Algoritma Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 2340,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 2977,
+    "title": "Keamanan Siber Vol.8",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6566,
+    "title": "Basis Data Vol.5",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 1701,
+    "title": "Sistem Operasi Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1266,
+    "title": "Basis Data Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7604,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1254,
+    "title": "Algoritma Vol.2",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 7401,
+    "title": "Rekayasa Perangkat Lunak Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5757,
+    "title": "Basis Data Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 8488,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 2405,
+    "title": "Cloud Computing Vol.7",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 7840,
+    "title": "Pemrograman Mobile Vol.2",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4409,
+    "title": "Struktur Data Vol.10",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 2847,
+    "title": "Sistem Operasi Vol.6",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 7600,
+    "title": "Jaringan Komputer Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8326,
+    "title": "Data Mining Vol.5",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8796,
+    "title": "Algoritma Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1009,
+    "title": "Android Vol.10",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 5644,
+    "title": "Pemrograman C++ Vol.10",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 3129,
+    "title": "Algoritma Vol.10",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9802,
+    "title": "Pemrograman Java Vol.2",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 1186,
+    "title": "Sistem Operasi Vol.5",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6046,
+    "title": "Pemrograman Python Vol.5",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 1029,
+    "title": "Struktur Data Vol.5",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 9642,
+    "title": "Sistem Operasi Vol.2",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 2351,
+    "title": "Android Vol.8",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 8035,
+    "title": "Pemrograman Mobile Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2191,
+    "title": "Machine Learning Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3798,
+    "title": "Basis Data Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8556,
+    "title": "Basis Data Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1201,
+    "title": "Jaringan Komputer Vol.7",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6413,
+    "title": "Sistem Operasi Vol.9",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 9814,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5807,
+    "title": "Pemrograman C++ Vol.6",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3276,
+    "title": "Struktur Data Vol.2",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 5907,
+    "title": "Internet of Things Vol.4",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 8157,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2382,
+    "title": "Machine Learning Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 9312,
+    "title": "Algoritma Vol.3",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1407,
+    "title": "Android Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7009,
+    "title": "Jaringan Komputer Vol.2",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2468,
+    "title": "Pemrograman Mobile Vol.1",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 8932,
+    "title": "Pemrograman Web Vol.9",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6485,
+    "title": "Basis Data Vol.2",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 8742,
+    "title": "Pemrograman Python Vol.7",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8647,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1036,
+    "title": "Android Vol.2",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3194,
+    "title": "Data Mining Vol.7",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 1562,
+    "title": "Computer Vision Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8908,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 5981,
+    "title": "Internet of Things Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 6852,
+    "title": "Pemrograman Web Vol.7",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 5594,
+    "title": "Pemrograman Java Vol.3",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 1056,
+    "title": "Pemrograman Java Vol.6",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 1133,
+    "title": "Keamanan Siber Vol.9",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2983,
+    "title": "Komputasi Paralel Vol.2",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7986,
+    "title": "Pemrograman C++ Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 9263,
+    "title": "Komputasi Paralel Vol.2",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5039,
+    "title": "Pemrograman C++ Vol.10",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4497,
+    "title": "Pemrograman Web Vol.5",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3928,
+    "title": "Pemrograman Web Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4408,
+    "title": "Machine Learning Vol.3",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2842,
+    "title": "Kecerdasan Buatan Vol.2",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2006,
+    "title": "Struktur Data Vol.8",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 4896,
+    "title": "Computer Vision Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 6695,
+    "title": "Pemrograman Python Vol.5",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1362,
+    "title": "Internet of Things Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1163,
+    "title": "Jaringan Komputer Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 9064,
+    "title": "Algoritma Vol.1",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9224,
+    "title": "Pemrograman Java Vol.8",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 2740,
+    "title": "Kecerdasan Buatan Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 2518,
+    "title": "Cloud Computing Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3085,
+    "title": "Algoritma Vol.8",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 2849,
+    "title": "Keamanan Siber Vol.5",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 4381,
+    "title": "Data Mining Vol.9",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 5387,
+    "title": "Sistem Operasi Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 7732,
+    "title": "Basis Data Vol.1",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3815,
+    "title": "Basis Data Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 5696,
+    "title": "Kecerdasan Buatan Vol.6",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9773,
+    "title": "Pemrograman Python Vol.4",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6422,
+    "title": "Komputasi Paralel Vol.3",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 5034,
+    "title": "Basis Data Vol.7",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 5896,
+    "title": "Pemrograman Java Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3785,
+    "title": "Computer Vision Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 2583,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3284,
+    "title": "Keamanan Siber Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1846,
+    "title": "Machine Learning Vol.10",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1010,
+    "title": "Algoritma Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 3782,
+    "title": "Kecerdasan Buatan Vol.5",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 3795,
+    "title": "Pemrograman C++ Vol.1",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 2979,
+    "title": "Jaringan Komputer Vol.1",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6231,
+    "title": "Pemrograman Python Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2540,
+    "title": "Internet of Things Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 4759,
+    "title": "Komputasi Paralel Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 7271,
+    "title": "Sistem Operasi Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 2266,
+    "title": "Pemrograman Web Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 9890,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3369,
+    "title": "Struktur Data Vol.4",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 7875,
+    "title": "Algoritma Vol.9",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 6668,
+    "title": "Pemrograman Java Vol.10",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 9402,
+    "title": "Computer Vision Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 5683,
+    "title": "Keamanan Siber Vol.3",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 4378,
+    "title": "Pemrograman Python Vol.1",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 2678,
+    "title": "Jaringan Komputer Vol.3",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8811,
+    "title": "Android Vol.10",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1181,
+    "title": "Keamanan Siber Vol.5",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8730,
+    "title": "Pemrograman Java Vol.5",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4502,
+    "title": "Pemrograman Java Vol.6",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1449,
+    "title": "Jaringan Komputer Vol.10",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8988,
+    "title": "Pemrograman Web Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4197,
+    "title": "Struktur Data Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1844,
+    "title": "Struktur Data Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7062,
+    "title": "Sistem Operasi Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 5670,
+    "title": "Algoritma Vol.1",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7633,
+    "title": "Struktur Data Vol.8",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 5976,
+    "title": "Pemrograman Java Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3519,
+    "title": "Basis Data Vol.7",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 8705,
+    "title": "Pemrograman Python Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4164,
+    "title": "Pemrograman Java Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 6402,
+    "title": "Rekayasa Perangkat Lunak Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 8554,
+    "title": "Jaringan Komputer Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7540,
+    "title": "Basis Data Vol.7",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 2277,
+    "title": "Pemrograman Java Vol.10",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 4478,
+    "title": "Rekayasa Perangkat Lunak Vol.7",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4251,
+    "title": "Struktur Data Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 5575,
+    "title": "Machine Learning Vol.1",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7626,
+    "title": "Komputasi Paralel Vol.5",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 7360,
+    "title": "Basis Data Vol.8",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4576,
+    "title": "Struktur Data Vol.1",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 6137,
+    "title": "Struktur Data Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5293,
+    "title": "Computer Vision Vol.10",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 2475,
+    "title": "Jaringan Komputer Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 6343,
+    "title": "Kecerdasan Buatan Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2333,
+    "title": "Keamanan Siber Vol.5",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9294,
+    "title": "Pemrograman Mobile Vol.6",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 2882,
+    "title": "Pemrograman Python Vol.8",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 7895,
+    "title": "Pemrograman C++ Vol.4",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 8280,
+    "title": "Rekayasa Perangkat Lunak Vol.8",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5202,
+    "title": "Cloud Computing Vol.7",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 4995,
+    "title": "Rekayasa Perangkat Lunak Vol.9",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 5267,
+    "title": "Pemrograman Mobile Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 6304,
+    "title": "Struktur Data Vol.1",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3604,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4434,
+    "title": "Data Mining Vol.2",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 5066,
+    "title": "Pemrograman Web Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7792,
+    "title": "Pemrograman Python Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9124,
+    "title": "Data Mining Vol.6",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9597,
+    "title": "Machine Learning Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1783,
+    "title": "Machine Learning Vol.4",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 6303,
+    "title": "Basis Data Vol.8",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3052,
+    "title": "Komputasi Paralel Vol.6",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9281,
+    "title": "Rekayasa Perangkat Lunak Vol.4",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 7976,
+    "title": "Computer Vision Vol.2",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 9577,
+    "title": "Sistem Operasi Vol.8",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5603,
+    "title": "Sistem Operasi Vol.6",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1018,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 9210,
+    "title": "Algoritma Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2787,
+    "title": "Keamanan Siber Vol.7",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3157,
+    "title": "Struktur Data Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 1862,
+    "title": "Jaringan Komputer Vol.9",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 5074,
+    "title": "Basis Data Vol.1",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8946,
+    "title": "Pemrograman Java Vol.3",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 8672,
+    "title": "Computer Vision Vol.2",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 9098,
+    "title": "Pemrograman C++ Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3357,
+    "title": "Android Vol.10",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7155,
+    "title": "Basis Data Vol.2",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3696,
+    "title": "Machine Learning Vol.7",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2722,
+    "title": "Sistem Operasi Vol.4",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1295,
+    "title": "Struktur Data Vol.3",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 7084,
+    "title": "Basis Data Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 3851,
+    "title": "Pemrograman C++ Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 2620,
+    "title": "Komputasi Paralel Vol.10",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9287,
+    "title": "Computer Vision Vol.10",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3912,
+    "title": "Rekayasa Perangkat Lunak Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 8004,
+    "title": "Keamanan Siber Vol.4",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 1580,
+    "title": "Cloud Computing Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 8368,
+    "title": "Pemrograman Mobile Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4582,
+    "title": "Android Vol.2",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3987,
+    "title": "Algoritma Vol.1",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 7008,
+    "title": "Data Mining Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 7393,
+    "title": "Machine Learning Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 6506,
+    "title": "Sistem Operasi Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3138,
+    "title": "Rekayasa Perangkat Lunak Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9422,
+    "title": "Data Mining Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8183,
+    "title": "Struktur Data Vol.10",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 6803,
+    "title": "Basis Data Vol.2",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4965,
+    "title": "Pemrograman Java Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 5042,
+    "title": "Machine Learning Vol.5",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 6438,
+    "title": "Keamanan Siber Vol.9",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1361,
+    "title": "Kecerdasan Buatan Vol.5",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 2896,
+    "title": "Algoritma Vol.9",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 5958,
+    "title": "Cloud Computing Vol.7",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 9615,
+    "title": "Sistem Operasi Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9982,
+    "title": "Sistem Operasi Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1162,
+    "title": "Komputasi Paralel Vol.2",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3271,
+    "title": "Machine Learning Vol.8",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 2593,
+    "title": "Cloud Computing Vol.3",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2196,
+    "title": "Basis Data Vol.1",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 5904,
+    "title": "Pemrograman Mobile Vol.3",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 3543,
+    "title": "Komputasi Paralel Vol.5",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8025,
+    "title": "Algoritma Vol.7",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 5163,
+    "title": "Sistem Operasi Vol.7",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 9187,
+    "title": "Cloud Computing Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6615,
+    "title": "Pemrograman Java Vol.6",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 7526,
+    "title": "Computer Vision Vol.4",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 1999,
+    "title": "Pemrograman Python Vol.2",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 8273,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 9461,
+    "title": "Android Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 8362,
+    "title": "Pemrograman Java Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 4707,
+    "title": "Android Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 2572,
+    "title": "Pemrograman C++ Vol.2",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 9531,
+    "title": "Basis Data Vol.3",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1869,
+    "title": "Struktur Data Vol.10",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5522,
+    "title": "Pemrograman Java Vol.5",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8194,
+    "title": "Keamanan Siber Vol.3",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 2131,
+    "title": "Pemrograman C++ Vol.6",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4474,
+    "title": "Keamanan Siber Vol.7",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 7831,
+    "title": "Cloud Computing Vol.7",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 2662,
+    "title": "Algoritma Vol.10",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 7731,
+    "title": "Pemrograman Web Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6550,
+    "title": "Computer Vision Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2271,
+    "title": "Basis Data Vol.7",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 2436,
+    "title": "Algoritma Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 6409,
+    "title": "Pemrograman Web Vol.5",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 6055,
+    "title": "Cloud Computing Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 5360,
+    "title": "Internet of Things Vol.7",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4210,
+    "title": "Struktur Data Vol.5",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 9514,
+    "title": "Kecerdasan Buatan Vol.4",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 9195,
+    "title": "Basis Data Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2903,
+    "title": "Cloud Computing Vol.5",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4799,
+    "title": "Pemrograman Mobile Vol.3",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 5867,
+    "title": "Komputasi Paralel Vol.7",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 4116,
+    "title": "Jaringan Komputer Vol.10",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 5135,
+    "title": "Data Mining Vol.8",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 4814,
+    "title": "Sistem Operasi Vol.4",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 7929,
+    "title": "Algoritma Vol.2",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 5227,
+    "title": "Android Vol.4",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1534,
+    "title": "Algoritma Vol.9",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9929,
+    "title": "Computer Vision Vol.1",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 8537,
+    "title": "Internet of Things Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 5510,
+    "title": "Keamanan Siber Vol.10",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2448,
+    "title": "Pemrograman Python Vol.1",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 8281,
+    "title": "Android Vol.1",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 1877,
+    "title": "Computer Vision Vol.8",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5079,
+    "title": "Pemrograman C++ Vol.3",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 4741,
+    "title": "Basis Data Vol.10",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 1560,
+    "title": "Keamanan Siber Vol.1",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 8941,
+    "title": "Pemrograman Mobile Vol.2",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3263,
+    "title": "Struktur Data Vol.1",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 5520,
+    "title": "Pemrograman Java Vol.3",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6565,
+    "title": "Komputasi Paralel Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 6394,
+    "title": "Data Mining Vol.9",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 5934,
+    "title": "Algoritma Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6920,
+    "title": "Pemrograman Java Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 2074,
+    "title": "Pemrograman Java Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 9133,
+    "title": "Pemrograman Python Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 5838,
+    "title": "Data Mining Vol.9",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4047,
+    "title": "Struktur Data Vol.2",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 2401,
+    "title": "Machine Learning Vol.7",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8152,
+    "title": "Pemrograman C++ Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3991,
+    "title": "Pemrograman C++ Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 7766,
+    "title": "Android Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3561,
+    "title": "Pemrograman Python Vol.2",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 8099,
+    "title": "Struktur Data Vol.1",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5475,
+    "title": "Keamanan Siber Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 1262,
+    "title": "Algoritma Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 6069,
+    "title": "Data Mining Vol.7",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9448,
+    "title": "Machine Learning Vol.4",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2298,
+    "title": "Android Vol.1",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 6439,
+    "title": "Android Vol.5",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4260,
+    "title": "Machine Learning Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1750,
+    "title": "Keamanan Siber Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7726,
+    "title": "Algoritma Vol.7",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 1251,
+    "title": "Kecerdasan Buatan Vol.10",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 5161,
+    "title": "Algoritma Vol.9",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3041,
+    "title": "Rekayasa Perangkat Lunak Vol.6",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8912,
+    "title": "Rekayasa Perangkat Lunak Vol.5",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2260,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4884,
+    "title": "Internet of Things Vol.3",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4159,
+    "title": "Komputasi Paralel Vol.9",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 4456,
+    "title": "Jaringan Komputer Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 7569,
+    "title": "Pemrograman Python Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3118,
+    "title": "Basis Data Vol.1",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5619,
+    "title": "Kecerdasan Buatan Vol.8",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 8504,
+    "title": "Kecerdasan Buatan Vol.5",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 3011,
+    "title": "Pemrograman C++ Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 6527,
+    "title": "Keamanan Siber Vol.8",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4397,
+    "title": "Pemrograman Web Vol.8",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4072,
+    "title": "Pemrograman Mobile Vol.9",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2693,
+    "title": "Machine Learning Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5850,
+    "title": "Sistem Operasi Vol.5",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6147,
+    "title": "Pemrograman C++ Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 5138,
+    "title": "Rekayasa Perangkat Lunak Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8437,
+    "title": "Pemrograman Java Vol.4",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1103,
+    "title": "Keamanan Siber Vol.8",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9359,
+    "title": "Pemrograman Mobile Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1346,
+    "title": "Jaringan Komputer Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3366,
+    "title": "Internet of Things Vol.8",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 9709,
+    "title": "Basis Data Vol.2",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 4351,
+    "title": "Computer Vision Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 6198,
+    "title": "Computer Vision Vol.3",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 6998,
+    "title": "Android Vol.5",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3618,
+    "title": "Pemrograman Python Vol.6",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3401,
+    "title": "Rekayasa Perangkat Lunak Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3235,
+    "title": "Pemrograman Java Vol.10",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 5652,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3117,
+    "title": "Cloud Computing Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5969,
+    "title": "Machine Learning Vol.10",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1075,
+    "title": "Jaringan Komputer Vol.3",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 9345,
+    "title": "Pemrograman C++ Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 2885,
+    "title": "Keamanan Siber Vol.1",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2483,
+    "title": "Kecerdasan Buatan Vol.7",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2690,
+    "title": "Keamanan Siber Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 9150,
+    "title": "Komputasi Paralel Vol.9",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 7325,
+    "title": "Keamanan Siber Vol.5",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7209,
+    "title": "Data Mining Vol.5",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 5349,
+    "title": "Pemrograman C++ Vol.6",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6884,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4790,
+    "title": "Algoritma Vol.4",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4820,
+    "title": "Sistem Operasi Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 4598,
+    "title": "Rekayasa Perangkat Lunak Vol.1",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5707,
+    "title": "Pemrograman C++ Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 7121,
+    "title": "Kecerdasan Buatan Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3222,
+    "title": "Algoritma Vol.9",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 3518,
+    "title": "Pemrograman Java Vol.5",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 8453,
+    "title": "Computer Vision Vol.7",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1583,
+    "title": "Internet of Things Vol.5",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 9502,
+    "title": "Struktur Data Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6429,
+    "title": "Internet of Things Vol.2",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6259,
+    "title": "Internet of Things Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 8961,
+    "title": "Internet of Things Vol.3",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 9567,
+    "title": "Internet of Things Vol.7",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 2452,
+    "title": "Rekayasa Perangkat Lunak Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7125,
+    "title": "Sistem Operasi Vol.3",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 4816,
+    "title": "Cloud Computing Vol.10",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 4305,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 6301,
+    "title": "Basis Data Vol.4",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 9781,
+    "title": "Pemrograman Java Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3189,
+    "title": "Pemrograman Web Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3542,
+    "title": "Keamanan Siber Vol.10",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1216,
+    "title": "Pemrograman Java Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 8476,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7847,
+    "title": "Algoritma Vol.1",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3354,
+    "title": "Computer Vision Vol.4",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9870,
+    "title": "Basis Data Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2588,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3731,
+    "title": "Android Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1601,
+    "title": "Cloud Computing Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 7825,
+    "title": "Computer Vision Vol.9",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4627,
+    "title": "Cloud Computing Vol.10",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1709,
+    "title": "Pemrograman C++ Vol.8",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 5608,
+    "title": "Keamanan Siber Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3557,
+    "title": "Pemrograman Mobile Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 4722,
+    "title": "Jaringan Komputer Vol.10",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 9824,
+    "title": "Rekayasa Perangkat Lunak Vol.2",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 9967,
+    "title": "Cloud Computing Vol.7",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 4748,
+    "title": "Kecerdasan Buatan Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 4529,
+    "title": "Computer Vision Vol.2",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3973,
+    "title": "Pemrograman Mobile Vol.5",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 5487,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 4877,
+    "title": "Kecerdasan Buatan Vol.8",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 1529,
+    "title": "Sistem Operasi Vol.1",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 9983,
+    "title": "Computer Vision Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 6232,
+    "title": "Sistem Operasi Vol.10",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 3483,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8588,
+    "title": "Basis Data Vol.3",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 2237,
+    "title": "Pemrograman Python Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 6780,
+    "title": "Data Mining Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 6325,
+    "title": "Basis Data Vol.6",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 7978,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1704,
+    "title": "Data Mining Vol.10",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 9388,
+    "title": "Keamanan Siber Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 8950,
+    "title": "Data Mining Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2316,
+    "title": "Pemrograman Mobile Vol.10",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1570,
+    "title": "Jaringan Komputer Vol.8",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2481,
+    "title": "Komputasi Paralel Vol.2",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 1478,
+    "title": "Internet of Things Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7124,
+    "title": "Kecerdasan Buatan Vol.4",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4796,
+    "title": "Pemrograman Python Vol.3",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 4143,
+    "title": "Rekayasa Perangkat Lunak Vol.9",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3511,
+    "title": "Algoritma Vol.10",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 5691,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6750,
+    "title": "Machine Learning Vol.2",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 3221,
+    "title": "Sistem Operasi Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9771,
+    "title": "Rekayasa Perangkat Lunak Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 6925,
+    "title": "Machine Learning Vol.10",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3273,
+    "title": "Android Vol.9",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 2883,
+    "title": "Internet of Things Vol.10",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 4688,
+    "title": "Kecerdasan Buatan Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2471,
+    "title": "Basis Data Vol.9",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7884,
+    "title": "Struktur Data Vol.8",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 6574,
+    "title": "Cloud Computing Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 1637,
+    "title": "Data Mining Vol.2",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 6331,
+    "title": "Pemrograman C++ Vol.3",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 8722,
+    "title": "Struktur Data Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 1528,
+    "title": "Struktur Data Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3891,
+    "title": "Jaringan Komputer Vol.9",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 5762,
+    "title": "Android Vol.2",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 2047,
+    "title": "Algoritma Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 2963,
+    "title": "Sistem Operasi Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 5121,
+    "title": "Pemrograman Mobile Vol.1",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3313,
+    "title": "Jaringan Komputer Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 9538,
+    "title": "Android Vol.9",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 8695,
+    "title": "Keamanan Siber Vol.3",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5579,
+    "title": "Pemrograman C++ Vol.10",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7776,
+    "title": "Jaringan Komputer Vol.6",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 9902,
+    "title": "Sistem Operasi Vol.3",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 9690,
+    "title": "Computer Vision Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1609,
+    "title": "Internet of Things Vol.6",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1154,
+    "title": "Pemrograman Web Vol.3",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 7443,
+    "title": "Computer Vision Vol.8",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 3053,
+    "title": "Pemrograman C++ Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 8938,
+    "title": "Pemrograman Java Vol.9",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 2300,
+    "title": "Struktur Data Vol.4",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 7088,
+    "title": "Machine Learning Vol.2",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 8475,
+    "title": "Computer Vision Vol.6",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1400,
+    "title": "Struktur Data Vol.1",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 4285,
+    "title": "Computer Vision Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 1271,
+    "title": "Algoritma Vol.10",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 6874,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 4102,
+    "title": "Machine Learning Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7049,
+    "title": "Pemrograman Web Vol.1",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7975,
+    "title": "Machine Learning Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5530,
+    "title": "Data Mining Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 3580,
+    "title": "Pemrograman Mobile Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 8818,
+    "title": "Basis Data Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3469,
+    "title": "Komputasi Paralel Vol.10",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 4330,
+    "title": "Algoritma Vol.8",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 3774,
+    "title": "Pemrograman C++ Vol.2",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 6533,
+    "title": "Pemrograman Web Vol.7",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 2869,
+    "title": "Android Vol.5",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2647,
+    "title": "Pemrograman Mobile Vol.3",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 5542,
+    "title": "Machine Learning Vol.9",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3042,
+    "title": "Pemrograman Python Vol.4",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 1943,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 9906,
+    "title": "Computer Vision Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1876,
+    "title": "Cloud Computing Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 7067,
+    "title": "Algoritma Vol.3",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 9013,
+    "title": "Algoritma Vol.2",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3446,
+    "title": "Android Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 9500,
+    "title": "Basis Data Vol.6",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2424,
+    "title": "Keamanan Siber Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6348,
+    "title": "Pemrograman Python Vol.1",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 8434,
+    "title": "Jaringan Komputer Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 5979,
+    "title": "Android Vol.10",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 3901,
+    "title": "Machine Learning Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 6052,
+    "title": "Algoritma Vol.10",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 5788,
+    "title": "Cloud Computing Vol.9",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3873,
+    "title": "Android Vol.6",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 1364,
+    "title": "Pemrograman Mobile Vol.2",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 1256,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 2065,
+    "title": "Komputasi Paralel Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5233,
+    "title": "Pemrograman Web Vol.9",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 5226,
+    "title": "Basis Data Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5548,
+    "title": "Sistem Operasi Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 5401,
+    "title": "Algoritma Vol.1",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5328,
+    "title": "Pemrograman C++ Vol.5",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6311,
+    "title": "Pemrograman C++ Vol.9",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 8205,
+    "title": "Keamanan Siber Vol.1",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 7367,
+    "title": "Data Mining Vol.2",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1217,
+    "title": "Pemrograman C++ Vol.7",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 8343,
+    "title": "Pemrograman Mobile Vol.9",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 6660,
+    "title": "Struktur Data Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2706,
+    "title": "Pemrograman Python Vol.4",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 9035,
+    "title": "Kecerdasan Buatan Vol.9",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 4801,
+    "title": "Struktur Data Vol.2",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7937,
+    "title": "Keamanan Siber Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4973,
+    "title": "Android Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3953,
+    "title": "Pemrograman C++ Vol.3",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 2414,
+    "title": "Pemrograman Java Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 3214,
+    "title": "Cloud Computing Vol.2",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3783,
+    "title": "Komputasi Paralel Vol.3",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 6412,
+    "title": "Komputasi Paralel Vol.5",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2632,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2148,
+    "title": "Internet of Things Vol.9",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 3522,
+    "title": "Rekayasa Perangkat Lunak Vol.1",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 9843,
+    "title": "Cloud Computing Vol.7",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 3879,
+    "title": "Keamanan Siber Vol.4",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 3507,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 1832,
+    "title": "Pemrograman Java Vol.6",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4609,
+    "title": "Internet of Things Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 4956,
+    "title": "Sistem Operasi Vol.4",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2501,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4544,
+    "title": "Pemrograman Java Vol.1",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 4022,
+    "title": "Computer Vision Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 9833,
+    "title": "Pemrograman Web Vol.5",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 7107,
+    "title": "Computer Vision Vol.1",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 9940,
+    "title": "Machine Learning Vol.5",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 8515,
+    "title": "Pemrograman Python Vol.9",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7279,
+    "title": "Data Mining Vol.1",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 2934,
+    "title": "Basis Data Vol.2",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 8917,
+    "title": "Keamanan Siber Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 4665,
+    "title": "Algoritma Vol.4",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 1958,
+    "title": "Jaringan Komputer Vol.4",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 2318,
+    "title": "Pemrograman Web Vol.6",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 7780,
+    "title": "Jaringan Komputer Vol.5",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 5289,
+    "title": "Pemrograman Mobile Vol.3",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 7647,
+    "title": "Pemrograman C++ Vol.9",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 6388,
+    "title": "Algoritma Vol.5",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 9654,
+    "title": "Kecerdasan Buatan Vol.7",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 4597,
+    "title": "Komputasi Paralel Vol.9",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 8389,
+    "title": "Pemrograman C++ Vol.5",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 6569,
+    "title": "Pemrograman Java Vol.2",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 9457,
+    "title": "Sistem Operasi Vol.5",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 6638,
+    "title": "Sistem Operasi Vol.4",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5445,
+    "title": "Komputasi Paralel Vol.2",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 6595,
+    "title": "Algoritma Vol.6",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 7384,
+    "title": "Pemrograman Web Vol.8",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 6727,
+    "title": "Cloud Computing Vol.4",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 2252,
+    "title": "Sistem Operasi Vol.2",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 3503,
+    "title": "Pemrograman Web Vol.8",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 4181,
+    "title": "Android Vol.2",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1975,
+    "title": "Android Vol.2",
+    "author": "Dewi Lestari"
+  },
+  {
+    "code": 3714,
+    "title": "Basis Data Vol.6",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 8703,
+    "title": "Internet of Things Vol.2",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 2062,
+    "title": "Sistem Operasi Vol.4",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 3532,
+    "title": "Computer Vision Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 8794,
+    "title": "Basis Data Vol.8",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 8849,
+    "title": "Machine Learning Vol.4",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 6178,
+    "title": "Pemrograman Python Vol.9",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 4171,
+    "title": "Keamanan Siber Vol.3",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5311,
+    "title": "Keamanan Siber Vol.3",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 5693,
+    "title": "Pemrograman C++ Vol.7",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 3663,
+    "title": "Pemrograman Java Vol.3",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5402,
+    "title": "Komputasi Paralel Vol.2",
+    "author": "Rizki Maulana"
+  },
+  {
+    "code": 7269,
+    "title": "Machine Learning Vol.2",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 7371,
+    "title": "Kecerdasan Buatan Vol.7",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 4604,
+    "title": "Struktur Data Vol.2",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 3203,
+    "title": "Pemrograman Web Vol.3",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 3861,
+    "title": "Pemrograman Java Vol.5",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 8028,
+    "title": "Pemrograman Java Vol.2",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 1309,
+    "title": "Basis Data Vol.7",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 4919,
+    "title": "Pemrograman Mobile Vol.8",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 5390,
+    "title": "Pemrograman Web Vol.4",
+    "author": "Agus Saputra"
+  },
+  {
+    "code": 7206,
+    "title": "Algoritma Vol.10",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 2667,
+    "title": "Basis Data Vol.9",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 8816,
+    "title": "Cloud Computing Vol.8",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 1247,
+    "title": "Pemrograman Mobile Vol.4",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 5409,
+    "title": "Komputasi Paralel Vol.4",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 4166,
+    "title": "Kecerdasan Buatan Vol.3",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 6048,
+    "title": "Rekayasa Perangkat Lunak Vol.1",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 3073,
+    "title": "Pemrograman C++ Vol.4",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 9252,
+    "title": "Sistem Operasi Vol.5",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 4320,
+    "title": "Pemrograman Mobile Vol.10",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 7536,
+    "title": "Keamanan Siber Vol.8",
+    "author": "Dian Prasetyo"
+  },
+  {
+    "code": 3860,
+    "title": "Rekayasa Perangkat Lunak Vol.9",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 9146,
+    "title": "Keamanan Siber Vol.8",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 7287,
+    "title": "Internet of Things Vol.4",
+    "author": "Fajar Nugroho"
+  },
+  {
+    "code": 1941,
+    "title": "Sistem Operasi Vol.3",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 5052,
+    "title": "Data Mining Vol.7",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 2815,
+    "title": "Keamanan Siber Vol.9",
+    "author": "Yusuf Hidayat"
+  },
+  {
+    "code": 1500,
+    "title": "Pemrograman Mobile Vol.7",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 1214,
+    "title": "Rekayasa Perangkat Lunak Vol.2",
+    "author": "Hendra Kurniawan"
+  },
+  {
+    "code": 6561,
+    "title": "Keamanan Siber Vol.9",
+    "author": "Rina Marlina"
+  },
+  {
+    "code": 7378,
+    "title": "Basis Data Vol.9",
+    "author": "Rudi Hartono"
+  },
+  {
+    "code": 6170,
+    "title": "Data Mining Vol.6",
+    "author": "Nur Aisyah"
+  },
+  {
+    "code": 5858,
+    "title": "Basis Data Vol.8",
+    "author": "Andi Wijaya"
+  },
+  {
+    "code": 6714,
+    "title": "Jaringan Komputer Vol.8",
+    "author": "Siti Rahma"
+  },
+  {
+    "code": 5882,
+    "title": "Sistem Operasi Vol.1",
+    "author": "Arif Setiawan"
+  },
+  {
+    "code": 7963,
+    "title": "Rekayasa Perangkat Lunak Vol.8",
+    "author": "Ahmad Fauzi"
+  },
+  {
+    "code": 3587,
+    "title": "Cloud Computing Vol.8",
+    "author": "Budi Santoso"
+  },
+  {
+    "code": 8204,
+    "title": "Pemrograman Python Vol.8",
+    "author": "Rizki Maulana"
+  }
+]
